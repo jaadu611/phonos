@@ -3,4 +3,5 @@ numpy>=1.24.0
 scipy>=1.10.0
 soundfile>=0.12.0
 voicefixer>=0.1.2
-bitsandbytes>=0.42.0
+kokoro>=0.9.4
+# bitsandbytes>=0.42.0  # optional: only needed for legacy phonos_v1.0.pt
